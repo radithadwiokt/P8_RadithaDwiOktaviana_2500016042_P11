@@ -1,0 +1,190 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #e5f1ef;
+  color: #333;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+}
+
+.todo-card {
+  background: white;
+  width: 100%;
+  max-width: 650px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.header h1 {
+  color: #287f78;
+  margin-bottom: 8px;
+}
+
+.header p {
+  color: #777;
+}
+
+/* Kotak statistik */
+.statistics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.stat-box {
+  background: #d5eae7;
+  padding: 18px 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.stat-box h3 {
+  color: #287f78;
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.stat-box p {
+  color: #456b67;
+  font-size: 13px;
+}
+
+/* Input tugas */
+.todo-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todo-form input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+.todo-form input:focus {
+  border-color: #287f78;
+}
+
+.todo-form button {
+  background: #287f78;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.todo-form button:hover {
+  background: #206a64;
+}
+
+/* Tombol filter */
+.filter-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filter-btn {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #287f78;
+  background: white;
+  color: #287f78;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: #287f78;
+  color: white;
+}
+
+/* Daftar tugas */
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  background: #f0f7f6;
+  border-radius: 8px;
+}
+
+.task-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.task-content span.completed {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.delete-btn {
+  background: #287f78;
+  color: white;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #206a64;
+}
+
+.empty-message {
+  text-align: center;
+  color: #888;
+  padding: 20px;
+}
+
+.all-done {
+  text-align: center;
+  color: #287f78;
+  margin-top: 15px;
+}
+
+/* Tampilan HP */
+@media (max-width: 500px) {
+  .todo-card {
+    padding: 20px;
+  }
+
+  .statistics {
+    gap: 7px;
+  }
+
+  .stat-box {
+    padding: 14px 5px;
+  }
+}
